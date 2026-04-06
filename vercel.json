@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "devCommand": "next dev",
+  "installCommand": "npm install",
+  "regions": ["iad1"],
+  "env": {
+    "FLOOM_API_URL": "@floom_api_url",
+    "FLOOM_API_KEY": "@floom_api_key"
+  }
+}
